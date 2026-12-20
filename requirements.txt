@@ -1,3 +1,4 @@
+./vendor/tradingview-screener
 fastmcp>=4.0.3
 pydantic
 httpx
